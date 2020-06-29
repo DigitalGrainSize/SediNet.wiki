@@ -10,8 +10,6 @@ This repository contains code and data to reproduce the above paper, as well as 
 
 The motivating idea behind SediNet is community development of tools for information extraction from images of sediment. You can use SediNet "off-the-shelf", or other people's models, or configure it for your own purposes.
 
-You can even choose to contribute imagery back to the project, so we can build bigger and better models collaboratively. If that sounds like something you would like to do, there is a [special repo](https://github.com/MARDAScience/SediNet-Contrib) for you wonderful people
-
 Within this package there are several examples of different ways it can be configured for estimating categorical variables and various numbers of continuous variables
 
 You can use the models in this repository for your purposes (and you might find them useful because they have been trained on large numbers of images). If that doesn't work for you, you can train SediNet for your own purposes even on small datasets
